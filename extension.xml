@@ -2,7 +2,7 @@
 <extension name="xrowworkflow">
     <metadata>
         <name>xrowworkflow</name>
-        <version>1.2.2</version>
+        <version>1.2.3</version>
         <status>approved</status>
         <copyright>Copyright (C) xrowgmbh; Copyright (C) 2026 7x</copyright>
         <license>as stated by the original authors</license>

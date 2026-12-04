@@ -1,6 +1,6 @@
 {
-    "name": "xrow/xrowworkflow-ls",
-    "description": "A common standard editorial publishing workflow for eZ Publish.",
+    "name": "se7enxweb/xrowworkflow",
+    "description": "A standard editorial publishing workflow for Exponential.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
